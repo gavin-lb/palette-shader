@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://weaho1sehosg"
+path="res://.godot/imported/compute_lut.glsl-dca0329d34b237c71ce1b64ba2aab2af.res"
+
+[deps]
+
+source_file="res://shaders/compute_lut.glsl"
+dest_files=["res://.godot/imported/compute_lut.glsl-dca0329d34b237c71ce1b64ba2aab2af.res"]
+
+[params]
+
